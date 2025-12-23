@@ -5,4 +5,10 @@ print(b)
 
 
 
+num = 443,423,54,324
+print(num , type(num))
+
+num2 = 500_00_000
+
+print(num2)
 
