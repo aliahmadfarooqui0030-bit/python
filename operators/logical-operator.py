@@ -28,3 +28,24 @@ fruits = ["apple", "banana", "cherry"]
 a = "mango" in fruits
 print(a)
 
+print("-----------------------------------")
+
+# or 
+
+result1 = True or False 
+result2 = "Ad" or "B"
+print(result2)
+
+result3 = "" or 4
+print(result3)
+
+result4 = "" or {} or []
+print(result4)
+
+# and 
+
+result1 = "" and 33
+print(result1)
+result2 = 5 and [443] and -1 and {4,54,23}
+print(result2)
+
