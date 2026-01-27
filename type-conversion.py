@@ -3,9 +3,10 @@
 a = "3"
 b = 2
 # print(type(b))
-result = pow(b,3)
+# result = pow(b,a)  # result_a = pow(a,3) # unsupported operand type(s)
+result = pow(b,int(a))
 print(result)
-# result_a = pow(a,3) # unsupported operand type(s)
+
 # print(result_a)
 
 import math 

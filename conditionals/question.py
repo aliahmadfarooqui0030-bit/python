@@ -63,20 +63,20 @@
 
 
 
-# num1 = int(input("Enter any number:"))
-# num2 = int(input("Enter any number:"))
-# num3 = int(input("Enter any number:"))
+num1 = int(input("Enter any number:"))
+num2 = int(input("Enter any number:"))
+num3 = int(input("Enter any number:"))
 
-# if (num1 > num2):  # 5 6 4
-#     if(num1 > num3):
-#         print("num1 : ",num1)
-#     else:
-#         print("num3 : ",num3)
-# else:
-#     if(num2 > num3):
-#         print("Num 2 :",num2)
-#     else:
-#         print("num3 :",num3)
+if (num1 > num2):  # 5 6 4
+    if(num1 > num3):
+        print("num1 : ",num1)
+    else:
+        print("num3 : ",num3)
+else:
+    if(num2 > num3):
+        print("Num 2 :",num2)
+    else:
+        print("num3 :",num3)
 
 
 
